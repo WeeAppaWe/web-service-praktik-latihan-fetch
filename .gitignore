@@ -1,0 +1,25 @@
+# General
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+
+# Environment Variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Editor directories
+.vscode/
+.idea/
+
+# Backend Specific
+Backend-API/data.db
+
+# Frontend (Next.js) Specific
+frontend-app/.next/
+frontend-app/out/
+frontend-app/build/
+frontend-app/coverage/
